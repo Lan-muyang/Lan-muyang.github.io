@@ -30,3 +30,4 @@ Wishing you a good day!
 * [DASCTF Tomcat CVE-2017-12615 尾斜杠绕过 Writeup](/writeup-11-20/11.29-DASCTF-Tomcat-CVE-2017-12615.html)
 * [DASCTF ActiveMQ CVE-2015-5254 实战 Writeup](/writeup-11-20/11.29-DASCTF-ActiveMQ-CVE-2015-5254.html)
 * [DASCTF WebLogic 弱口令部署 WAR Writeup](/writeup-11-20/11.29-DASCTF-Weblogic-Weak-Password.html)
+* [DASCTF Struts2 S2-008 devMode OGNL 注入 Writeup](/writeup-11-20/11.29-DASCTF-Struts2-s2-008.html)
