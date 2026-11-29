@@ -31,3 +31,4 @@ Wishing you a good day!
 * [DASCTF ActiveMQ CVE-2015-5254 实战 Writeup](/writeup-11-20/11.29-DASCTF-ActiveMQ-CVE-2015-5254.html)
 * [DASCTF WebLogic 弱口令部署 WAR Writeup](/writeup-11-20/11.29-DASCTF-Weblogic-Weak-Password.html)
 * [DASCTF Struts2 S2-008 devMode OGNL 注入 Writeup](/writeup-11-20/11.29-DASCTF-Struts2-s2-008.html)
+* [DASCTF uWSGI CVE-2018-7490 目录穿越 Writeup](/writeup-11-20/11.29-DASCTF-uwsgi-CVE-2018-7490.html)
