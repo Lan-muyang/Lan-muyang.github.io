@@ -24,3 +24,4 @@ Wishing you a good day!
 * [DASCTF Struts2 CVE-2017-9791 OGNL 沙箱绕过 Writeup](writeup/11.24-DASCTF-Struts2-CVE-2017-9791.md)
 * [DASCTF Struts2 S2-045 Content-Type OGNL 注入 Writeup](writeup/11.25-DASCTF-Struts2-s2-045.md)
 * [DASCTF Scrapyd 未授权上传恶意 egg Writeup](writeup/11.29-DASCTF-Scrapy-Scrapyd-UNACC.md)
+* [DASCTF Tomcat CVE-2017-12615 尾斜杠绕过 Writeup](writeup/11.29-DASCTF-Tomcat-CVE-2017-12615.md)
