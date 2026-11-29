@@ -29,3 +29,4 @@ Wishing you a good day!
 * [DASCTF Scrapyd 未授权上传恶意 egg Writeup](/writeup-11-20/11.29-DASCTF-Scrapy-Scrapyd-UNACC.html)
 * [DASCTF Tomcat CVE-2017-12615 尾斜杠绕过 Writeup](/writeup-11-20/11.29-DASCTF-Tomcat-CVE-2017-12615.html)
 * [DASCTF ActiveMQ CVE-2015-5254 实战 Writeup](/writeup-11-20/11.29-DASCTF-ActiveMQ-CVE-2015-5254.html)
+* [DASCTF WebLogic 弱口令部署 WAR Writeup](/writeup-11-20/11.29-DASCTF-Weblogic-Weak-Password.html)
