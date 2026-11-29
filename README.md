@@ -7,7 +7,7 @@
 *This is my first GitHub Pages site. Thanks for visiting!*
 Wishing you a good day!
 
-### 📝 My Writeups
+### 📝 My Writeups-1-10
 
 * [WebLogic CVE-2017-10271 RCE Writeup](/writeup-1-10/10.7%20CTF%20writeup.md)
 * [ThinkPHP 5.0.9 SQL Injection Writeup](/writeup-1-10/11.15%20ThinkPHP%20SQL%20Injection.md)
@@ -19,6 +19,9 @@ Wishing you a good day!
 * [Struts2 S2-001 OGNL 注入RCE Writeup](/writeup-1-10/11.17%20Struts2%20S2-001%20OGNL%E6%B3%A8%E5%85%A5RCE.md)
 * [ActiveMQ CVE-2016-3088 文件写入RCE Writeup](/writeup-1-10/11.17%20ActiveMQ%20CVE-2016-3088%20%E6%96%87%E4%BB%B6%E5%86%99%E5%85%A5RCE.md)
 * [BUUCTF PHP XXE 环境变量读取 Writeup](/writeup-1-10/11.19-BUUCTF-PHP-XXE-environ.md)
+
+### 📝 My Writeups-11-20
+
 * [DASCTF Samba CVE-2017-7494 匿名共享到 root Writeup](/writeup-11-20/11.23-DASCTF-Samba-CVE-2017-7494.html)
 * [DASCTF Supervisor CVE-2017-11610 盲 RCE 回显 Writeup](/writeup-11-20/11.23-DASCTF-Supervisor-CVE-2017-11610.html)
 * [DASCTF Struts2 CVE-2017-9791 OGNL 沙箱绕过 Writeup](/writeup-11-20/11.24-DASCTF-Struts2-CVE-2017-9791.html)
