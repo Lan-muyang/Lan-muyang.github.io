@@ -34,3 +34,4 @@ Wishing you a good day!
 * [DASCTF uWSGI CVE-2018-7490 目录穿越 Writeup](/writeup-11-20/11.29-DASCTF-uwsgi-CVE-2018-7490.html)
 
 ### 📝 My Writeups-21-30
+* [DASCTF HugeGraph CVE-2024-27348 Gremlin 沙箱逃逸 Writeup](/writeup-21-30/12.02-DASCTF-HugeGraph-CVE-2024-27348.html)
