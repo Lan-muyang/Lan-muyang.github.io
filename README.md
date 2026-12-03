@@ -22,16 +22,16 @@ Wishing you a good day!
 
 ### 📝 My Writeups-11-20
 
-* [DASCTF Samba CVE-2017-7494 匿名共享到 root Writeup](/writeup-11-20/11.23-DASCTF-Samba-CVE-2017-7494.html)
-* [DASCTF Supervisor CVE-2017-11610 盲 RCE 回显 Writeup](/writeup-11-20/11.23-DASCTF-Supervisor-CVE-2017-11610.html)
-* [DASCTF Struts2 CVE-2017-9791 OGNL 沙箱绕过 Writeup](/writeup-11-20/11.24-DASCTF-Struts2-CVE-2017-9791.html)
-* [DASCTF Struts2 S2-045 Content-Type OGNL 注入 Writeup](/writeup-11-20/11.25-DASCTF-Struts2-s2-045.html)
-* [DASCTF Scrapyd 未授权上传恶意 egg Writeup](/writeup-11-20/11.29-DASCTF-Scrapy-Scrapyd-UNACC.html)
-* [DASCTF Tomcat CVE-2017-12615 尾斜杠绕过 Writeup](/writeup-11-20/11.29-DASCTF-Tomcat-CVE-2017-12615.html)
-* [DASCTF ActiveMQ CVE-2015-5254 实战 Writeup](/writeup-11-20/11.29-DASCTF-ActiveMQ-CVE-2015-5254.html)
-* [DASCTF WebLogic 弱口令部署 WAR Writeup](/writeup-11-20/11.29-DASCTF-Weblogic-Weak-Password.html)
-* [DASCTF Struts2 S2-008 devMode OGNL 注入 Writeup](/writeup-11-20/11.29-DASCTF-Struts2-s2-008.html)
-* [DASCTF uWSGI CVE-2018-7490 目录穿越 Writeup](/writeup-11-20/11.29-DASCTF-uwsgi-CVE-2018-7490.html)
+* [DASCTF Samba CVE-2017-7494 匿名共享到 root Writeup](/writeup-11-20/11.23-DASCTF-Samba-CVE-2017-7494.md)
+* [DASCTF Supervisor CVE-2017-11610 盲 RCE 回显 Writeup](/writeup-11-20/11.23-DASCTF-Supervisor-CVE-2017-11610.md)
+* [DASCTF Struts2 CVE-2017-9791 OGNL 沙箱绕过 Writeup](/writeup-11-20/11.24-DASCTF-Struts2-CVE-2017-9791.md)
+* [DASCTF Struts2 S2-045 Content-Type OGNL 注入 Writeup](/writeup-11-20/11.25-DASCTF-Struts2-s2-045.md)
+* [DASCTF Scrapyd 未授权上传恶意 egg Writeup](/writeup-11-20/11.29-DASCTF-Scrapy-Scrapyd-UNACC.md)
+* [DASCTF Tomcat CVE-2017-12615 尾斜杠绕过 Writeup](/writeup-11-20/11.29-DASCTF-Tomcat-CVE-2017-12615.md)
+* [DASCTF ActiveMQ CVE-2015-5254 实战 Writeup](/writeup-11-20/11.29-DASCTF-ActiveMQ-CVE-2015-5254.md)
+* [DASCTF WebLogic 弱口令部署 WAR Writeup](/writeup-11-20/11.29-DASCTF-Weblogic-Weak-Password.md)
+* [DASCTF Struts2 S2-008 devMode OGNL 注入 Writeup](/writeup-11-20/11.29-DASCTF-Struts2-s2-008.md)
+* [DASCTF uWSGI CVE-2018-7490 目录穿越 Writeup](/writeup-11-20/11.29-DASCTF-uwsgi-CVE-2018-7490.md)
 
 ### 📝 My Writeups-21-30
 * [DASCTF HugeGraph CVE-2024-27348 Gremlin 沙箱逃逸 Writeup](/writeup-21-30/12.02-DASCTF-HugeGraph-CVE-2024-27348.md)
