@@ -36,3 +36,4 @@ Wishing you a good day!
 ### 📝 My Writeups-21-30
 * [DASCTF HugeGraph CVE-2024-27348 Gremlin 沙箱逃逸 Writeup](/writeup-21-30/12.02-DASCTF-HugeGraph-CVE-2024-27348.md)
 * [Struts2 S2-013 实战 Writeup：明明打穿了，回显却是空串](/writeup-21-30/12.02-BUUCTF-Struts2-s2-013-blocking-read.md)
+* [Weblogic SSRF 实战 Writeup：SSRF 只递了张地图，开刀的是 CVE-2017-10271](/writeup-21-30/12.04-BUUCTF-Weblogic-SSRF-workcontext.md)
