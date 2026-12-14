@@ -38,3 +38,4 @@ Wishing you a good day!
 * [Struts2 S2-013 实战 Writeup：明明打穿了，回显却是空串](/writeup-21-30/12.02-BUUCTF-Struts2-s2-013-blocking-read.html)
 * [Weblogic SSRF 实战 Writeup：SSRF 只递了张地图，开刀的是 CVE-2017-10271](/writeup-21-30/12.04-BUUCTF-Weblogic-SSRF-workcontext.html)
 * [Flask SSTI 实战 Writeup：config 是 Undefined，从子类下标一路摸到 os](/writeup-21-30/12.05-BUUCTF-Flask-SSTI-subclasses.html)
+* [PHPUnit CVE-2017-9841 实战 Writeup：一个 eval-stdin.php，五分钟收工](/writeup-21-30/12.14-BUUCTF-PHPUnit-CVE-2017-9841.html)
