@@ -40,3 +40,4 @@ Wishing you a good day!
 * [Flask SSTI 实战 Writeup：config 是 Undefined，从子类下标一路摸到 os](/writeup-21-30/12.05-BUUCTF-Flask-SSTI-subclasses.html)
 * [PHPUnit CVE-2017-9841 实战 Writeup：一个 eval-stdin.php，五分钟收工](/writeup-21-30/12.14-BUUCTF-PHPUnit-CVE-2017-9841.html)
 * [Weblogic CVE-2018-2628 实战 Writeup：T3 是幌子，落点才是真难题](/writeup-21-30/12.14-BUUCTF-Weblogic-CVE-2018-2628.html)
+* [Metabase CVE-2021-41277 实战 Writeup：/api/geojson 的 file:// 与 /proc/self/environ](/writeup-21-30/12.15-BUUCTF-Metabase-CVE-2021-41277.html)
