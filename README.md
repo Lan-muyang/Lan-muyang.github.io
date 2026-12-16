@@ -41,3 +41,4 @@ Wishing you a good day!
 * [PHPUnit CVE-2017-9841 实战 Writeup：一个 eval-stdin.php，五分钟收工](/writeup-21-30/12.14-BUUCTF-PHPUnit-CVE-2017-9841.html)
 * [Weblogic CVE-2018-2628 实战 Writeup：T3 是幌子，落点才是真难题](/writeup-21-30/12.14-BUUCTF-Weblogic-CVE-2018-2628.html)
 * [Metabase CVE-2021-41277 实战 Writeup：/api/geojson 的 file:// 与 /proc/self/environ](/writeup-21-30/12.15-BUUCTF-Metabase-CVE-2021-41277.html)
+* [Showdoc CNVD-2020-26585 实战 Writeup：文件名时间差绕过后缀过滤](/writeup-21-30/12.16-BUUCTF-Showdoc-CNVD-2020-26585.html)
