@@ -43,3 +43,4 @@ Wishing you a good day!
 * [Metabase CVE-2021-41277 实战 Writeup：/api/geojson 的 file:// 与 /proc/self/environ](/writeup-21-30/12.15-BUUCTF-Metabase-CVE-2021-41277.html)
 * [Showdoc CNVD-2020-26585 实战 Writeup：文件名时间差绕过后缀过滤](/writeup-21-30/12.16-BUUCTF-Showdoc-CNVD-2020-26585.html)
 * [Postgres CVE-2018-1058 实战 Writeup：给的密码是 postgres 的，不是 vulhub 的](/writeup-21-30/12.22-BUUCTF-Postgres-CVE-2018-1058.html)
+* [GeoServer CVE-2024-36401 实战 Writeup：回显不在响应里，在数据目录的 www 里](/writeup-21-30/12.22-BUUCTF-GeoServer-CVE-2024-36401.html)
